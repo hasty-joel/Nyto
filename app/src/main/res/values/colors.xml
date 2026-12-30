@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nyto_near_black">#FF080D18</color>
+    <color name="nyto_dark_navy">#FF0B1526</color>
+    <color name="nyto_icon_surface">#FF111217</color>
+    <color name="nyto_electric_cyan">#FF22D3EE</color>
+    <color name="nyto_blue">#FF168BFF</color>
+    <color name="nyto_white">#FFF4F7FB</color>
+    <color name="nyto_muted_slate">#FF8794A8</color>
+</resources>

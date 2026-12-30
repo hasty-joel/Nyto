@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">NYTO</string>
+    <string name="app_tagline">Your mind. Your notes. Your day.</string>
+    <string name="cd_nyto_logo">NYTO logo</string>
+    <string name="cd_nyto_icon">NYTO app icon</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_today">Today</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_todo">To-Do</string>
+    <string name="nav_folders">Folders</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_more">More</string>
+    <string name="action_new_note">Quick Note</string>
+    <string name="action_new_task">Quick Task</string>
+    <string name="action_back">Back</string>
+    <string name="action_pin">Pin</string>
+    <string name="action_unpin">Unpin</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_clear">Clear</string>
+    <string name="status_saving">Saving…</string>
+    <string name="status_saved">Saved</string>
+    <string name="status_offline_ready">Local • Offline</string>
+    <string name="reminder_channel_name">Task Reminders</string>
+    <string name="reminder_channel_desc">Optional reminders for NYTO tasks you schedule.</string>
+</resources>

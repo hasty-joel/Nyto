@@ -1,0 +1,6 @@
+{
+  "name": "NYTO",
+  "description": "Your mind. Your notes. Your day. A private, offline-first personal productivity app for notes, tasks, folders, and optional encrypted-transport Google Drive backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
