@@ -134,7 +134,6 @@ fun HomeScreen(
                 ) {
                     NytoBrandLogo(height = 28.dp)
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        OfflineStatusPill()
                         IconButton(
                             onClick = { onNavigate(NytoDestination.SEARCH) },
                             modifier = Modifier.testTag("home_search_button")
