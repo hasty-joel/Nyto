@@ -20,7 +20,10 @@ android {
     versionName = "1.0"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-    val oauthClientId = (System.getenv("GOOGLE_OAUTH_CLIENT_ID") ?: "").replace("\"", "")
+    val oauthClientId = (System.getenv("GOOGLE_OAUTH_CLIENT_ID") ?: "")
+      .trim()
+      .replace("\\", "")
+      .replace("\"", "")
     buildConfigField("String", "GOOGLE_OAUTH_CLIENT_ID", "\"$oauthClientId\"")
   }
 
